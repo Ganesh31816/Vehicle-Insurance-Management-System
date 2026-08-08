@@ -36,5 +36,3 @@ This project goes beyond basic CRUD operations, showcasing production-level data
 *   **Language:** SQL (Data Definition, Data Manipulation, Transaction Control)
 
 ---
-
-> *"A robust application starts with a bulletproof database."*
