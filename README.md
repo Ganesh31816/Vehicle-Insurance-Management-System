@@ -31,14 +31,6 @@ This project goes beyond basic CRUD operations, showcasing production-level data
 
 ---
 
-## Example Use Cases Handled
-
-*   **Ghost Vehicle Detection:** Identifying registered vehicles currently driving without active insurance contracts.
-*   **Automated Expirations:** Nightly cron-job routines to transition past-due policies to an "Expired" status.
-*   **Compliance Enforcement:** Database-level blocks preventing surveyors from approving claims without entering a payout amount, and blocking illegal NCB (No Claim Bonus) discounts.
-
----
-
 ## Technologies Used
 *   **Database:** MySQL / Relational DBMS
 *   **Language:** SQL (Data Definition, Data Manipulation, Transaction Control)
